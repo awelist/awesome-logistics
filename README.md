@@ -81,6 +81,7 @@ Platforms and tools supporting warehouse operations and order fulfillment.
 - [ShipBob](https://www.shipbob.com/) — Fulfillment platform for e-commerce logistics.
 - [ShipStation](https://www.shipstation.com/) — Shipping and order management platform.
 - [Flexe](https://www.flexe.com/) — On-demand warehousing and fulfillment network.
+- [UPS/FedEx Surcharge Effective-Date Checker](https://cincinnatus-management.github.io/ups-surcharge-audit/) — Free client-side tool to flag possible surcharge overcharges on UPS/FedEx invoices by comparing each line item against the published Daily Rate schedule in effect on the ship date.
 
 ## Related Awesome Lists
 
