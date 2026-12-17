@@ -38,6 +38,7 @@ Platforms for planning, executing, and optimizing the movement of goods.
 
 Platforms connecting shippers, carriers, and freight services.
 
+- [CNSourceKit](https://cnsourcekit.com) — Browser-based China shipping and 1688 landed cost calculator for comparing 12-country Air DDP, Sea DDP, and Express estimates with volumetric weight and CNY/USD FX spread checks.
 - [Flexport](https://www.flexport.com/) — Digital freight forwarding and global logistics platform.
 - [Freightos](https://www.freightos.com/) — Online freight marketplace for comparing and booking shipments.
 - [Uber Freight](https://www.uberfreight.com/) — Digital freight brokerage platform connecting carriers and shippers.
