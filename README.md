@@ -40,6 +40,7 @@ Platforms connecting shippers, carriers, and freight services.
 
 - [Flexport](https://www.flexport.com/) — Digital freight forwarding and global logistics platform.
 - [Freightos](https://www.freightos.com/) — Online freight marketplace for comparing and booking shipments.
+- [LoadExport](https://loadexport.com/) — Freight marketplace connecting shippers, forwarders, and carriers, with company checks before a load is handed over; invite-only trial, no fee.
 - [Uber Freight](https://www.uberfreight.com/) — Digital freight brokerage platform connecting carriers and shippers.
 
 ## Last-Mile Delivery
