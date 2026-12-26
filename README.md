@@ -97,3 +97,5 @@ Pull requests that do not adhere to the contribution guidelines may be closed.
 ## License
 
 [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
+
+- [IncoDesk MCP Server](https://incodesk.com/api/mcp) - Free Model Context Protocol server for 18-digit China USCC supplier checks, WCO 6-digit HS lookup, and DDP/CIF/FOB landed-cost modeling ([docs](https://incodesk.com/)).
