@@ -1,28 +1,27 @@
-# Awesome Logistics [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome)
+# Awesome Logistics
 
-[![DOI](https://zenodo.org/badge/1195527976.svg)](https://doi.org/10.5281/zenodo.19680504) <br />
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) [![DOI](https://zenodo.org/badge/1195527976.svg)](https://doi.org/10.5281/zenodo.19680504)
+
+## Table of Contents
+
+- [Transportation Management Systems (TMS)](#transportation-management-systems-tms)
+- [Freight & Shipping Platforms](#freight-shipping-platforms)
+- [Last-Mile Delivery](#last-mile-delivery)
+- [Fleet Management](#fleet-management)
+- [Tracking & Visibility](#tracking-visibility)
+- [Routing & Optimization](#routing-optimization)
+- [Warehousing & Fulfillment](#warehousing-fulfillment)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 📌 This repository is archived with Zenodo and can be cited using the DOI above.
 
 > A curated list of platforms, tools, and technologies for logistics, including transportation, freight management, routing, tracking, and delivery systems.
 
 _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
-
-## Contents
-
-- [Transportation Management Systems (TMS)](#transportation-management-systems-tms)
-- [Freight & Shipping Platforms](#freight--shipping-platforms)
-- [Last-Mile Delivery](#last-mile-delivery)
-- [Fleet Management](#fleet-management)
-- [Tracking & Visibility](#tracking--visibility)
-- [Routing & Optimization](#routing--optimization)
-- [Warehousing & Fulfillment](#warehousing--fulfillment)
 
 ## Transportation Management Systems (TMS)
 
